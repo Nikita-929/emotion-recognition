@@ -1,0 +1,16 @@
+torch
+torchvision
+snntorch
+numpy
+opencv-python
+scipy
+matplotlib
+librosa
+pyyaml
+sounddevice
+mediapipe
+kaggle
+Pillow
+fastapi
+uvicorn
+

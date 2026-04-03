@@ -1,0 +1,14 @@
+experiment:
+  name: emotion_recognition_snn
+  seed: 42
+
+data:
+  visual_root: datasets/visual/train
+  audio_root: datasets/audio/train
+
+training:
+  batch_size: 32
+  num_epochs: 50
+  learning_rate: 0.001
+
+
